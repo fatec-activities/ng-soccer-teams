@@ -1,0 +1,49 @@
+{
+  "teams": [
+    {
+      "id": 1,
+      "name": "Flamengo",
+      "mascot": "Urubu",
+      "sponsor": "Betano",
+      "nationalRank": 1,
+      "foundationYear": 1895,
+      "hasWorldClubCup": true
+    },
+    {
+      "id": 2,
+      "name": "Palmeiras",
+      "mascot": "Periquito",
+      "sponsor": "Sportingbet",
+      "nationalRank": 2,
+      "foundationYear": 1914,
+      "hasWorldClubCup": true
+    },
+    {
+      "id": 3,
+      "name": "Corinthians",
+      "mascot": "Mosqueteiro",
+      "sponsor": "Esportes da Sorte",
+      "nationalRank": 4,
+      "foundationYear": 1910,
+      "hasWorldClubCup": true
+    },
+    {
+      "id": 4,
+      "name": "São Paulo",
+      "mascot": "Santo Paulo",
+      "sponsor": "Unimed Seguros",
+      "nationalRank": 5,
+      "foundationYear": 1930,
+      "hasWorldClubCup": true
+    },
+    {
+      "id": 5,
+      "name": "Santos",
+      "mascot": "Orca",
+      "sponsor": "Novibet",
+      "nationalRank": 12,
+      "foundationYear": 1912,
+      "hasWorldClubCup": true
+    }
+  ]
+}

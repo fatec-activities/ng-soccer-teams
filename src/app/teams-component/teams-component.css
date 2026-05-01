@@ -1,0 +1,12 @@
+* {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.card {
+  border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+  border-color: #6f42c1;
+}

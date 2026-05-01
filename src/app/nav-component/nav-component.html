@@ -1,0 +1,24 @@
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm my-background-gradient">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" routerLink="/">
+      <i class="text-warning">SoccerTeams</i>
+    </a>
+
+    <ul class="navbar-nav ms-auto text-center">
+      <li class="nav-item">
+        <a class="nav-link active" routerLink="/" routerLinkActive="bg-light text-dark fw-semibold"
+          [routerLinkActiveOptions]="{ exact: true }">
+          <i>Home</i>
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/team" routerLinkActive="bg-light text-dark fw-semibold">
+          <i>Teams</i>
+        </a>
+      </li>
+    </ul>
+
+  </div>
+</nav>
